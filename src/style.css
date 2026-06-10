@@ -1,0 +1,12 @@
+#root{
+    width: 100vw;
+    height: 100vh;
+   
+    position: fixed;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+body{   
+    background-color:black ;
+}
